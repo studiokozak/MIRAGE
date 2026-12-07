@@ -2,13 +2,15 @@
   <img src="Screenshots/Studio_Kozak.png" width="500">
 </p>
 
-# MIRAGE
+<h1 align="center">MIRAGE</h1>
 
-*Keep the tone. Blur the shape.*
+<p align="center"><em>Keep the tone. Blur the shape.</em></p>
 
-![MIRAGE](Screenshots/MIRAGE.png)
+<p align="center">
+  <img src="Screenshots/MIRAGE.png" alt="MIRAGE">
+</p>
 
-## [Download Latest Release](https://github.com/studiokozak/MIRAGE/releases/latest)
+<h2 align="center"><a href="https://github.com/studiokozak/MIRAGE/releases/latest">Download Latest Release</a></h2>
 
 ---
 
