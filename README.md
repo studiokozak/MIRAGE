@@ -29,6 +29,12 @@ MIRAGE works in two ways.
 
 ---
 
+## What's new in version 1.1
+
+- The **SAVE** button is replaced by a **☰** menu with **Overwrite**, **Save As...** and **Preset Manager**, so you can no longer overwrite a preset by accident.
+
+---
+
 ## What you can do with MIRAGE
 
 - Soften drums, plucks or percussion that sound too sharp
@@ -175,7 +181,7 @@ The bar at the top of the window gives quick access to your presets.
 - Click the **preset name** to open or close the preset manager.
 - The word on the right of the name shows where the preset comes from. It can be **FACTORY**, the name of one of your folders, or **USER**.
 - An asterisk (**\***) after the name means you have changed the settings since loading the preset.
-- **SAVE** saves your changes into the current preset. If the preset is a factory preset, MIRAGE asks you for a new name instead.
+- The **☰** button opens a small menu. **Overwrite** saves your changes into the current preset and names it, so you always know what you replace (it is greyed out for a factory preset). **Save As...** saves a new preset, and **Preset Manager** opens or closes the manager.
 
 ### A/B comparison
 
@@ -271,7 +277,7 @@ The result can be barely noticeable, like a soft-focus lens, or completely trans
 
 ### Linux
 
-- 64-bit Linux (tested on Ubuntu 22.04)
+- 64-bit Linux (built on Ubuntu 22.04, should work on Ubuntu 22.04 or later and other recent distributions)
 - A DAW that supports VST3 or LV2 plugins (Reaper, Bitwig, Ardour, Carla...)
 
 ---
